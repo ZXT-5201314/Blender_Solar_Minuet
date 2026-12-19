@@ -1,0 +1,266 @@
+{
+  "8k_sun.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_sun.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 3696361,
+    "sha256": "f22b1cfb306ddce72a7e3b628668a0175b745038ce6268557cb2f7f1bdf98b9d"
+  },
+  "8k_mercury.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_mercury.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 15035740,
+    "sha256": "5c8bd885ae3571c6ba2cd34b3446b9c6d767e314bf0ee8c1d5c147cadd388fc3"
+  },
+  "2k_venus_atmosphere.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 229696,
+    "sha256": "225012ad4911730605c4e189ca2a3bf674fce50cc48aab4102b936b47d6991ac"
+  },
+  "8k_earth_daymap.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 4565076,
+    "sha256": "88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc"
+  },
+  "8k_mars.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_mars.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 8396951,
+    "sha256": "4cc52149924abc6ae507d63032f994e1d42a55cb82c09e002d1a567ff66c23ee"
+  },
+  "8k_jupiter.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_jupiter.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 3080980,
+    "sha256": "0bd844bf20822c4e3e80882b077859833c0dac44c7e4e1e0cd63d1b1b6d43085"
+  },
+  "8k_saturn.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_saturn.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 1098204,
+    "sha256": "0d39a4a490c87c3edabe00a3881a29bb3418364178c79c534fe0986e97e09853"
+  },
+  "2k_uranus.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/2k_uranus.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 77751,
+    "sha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d"
+  },
+  "8k_earth_clouds.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 11619184,
+    "sha256": "c792eca228989d36ebb45d3ea6ff1198be5e21a25d70d2fbcb2124ffd14ba7f5"
+  },
+  "8k_earth_nightmap.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_earth_nightmap.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 3144468,
+    "sha256": "9894e83a585a22c1c425e7ca4f987a9ba625bf08ecee45d3c9dcacae3c2ad5f7"
+  },
+  "8k_saturn_ring_alpha.png": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_saturn_ring_alpha.png",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 64790,
+    "sha256": "f1f826933c9ff87d64ecf0518d6256b8ed990b003722794f67e96e3d2b876ae4"
+  },
+  "moon.jpg": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_moon.jpg",
+    "provider": "Solar System Scope",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 15030356,
+    "sha256": "d1875bcec83588ca25e4802e576f6bb9f88b39e1e403cb41ff55867419c54796"
+  },
+  "neptune.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/neptune.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 1481888,
+    "sha256": "9f3a082a58b3b4d6ee3d75b98d9b44e5e9314e8ea728aa5bb20a6cb458e21d33"
+  },
+  "phobos.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/phobos.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-3.0",
+    "bundled": true,
+    "bytes": 590288,
+    "sha256": "0284e6131d5ec15e601a17eb02132cfd81ade307de88193928212106450f27de"
+  },
+  "deimos.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/deimos.jpg",
+    "provider": "Celestia Project",
+    "license": "CC0-1.0",
+    "bundled": true,
+    "bytes": 230043,
+    "sha256": "3454e8aeafabf878f82ed3db464bf8d63eda09c92a0aeb9a56cd3d36d0732b72"
+  },
+  "io.png": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/io.png",
+    "provider": "Celestia Project",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 11589437,
+    "sha256": "7c06333e3a738cb0921877c7d8be51a0ec42a6a72c9199d9b56377889cb132c4"
+  },
+  "europa.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/europa.jpg",
+    "provider": "Celestia Project",
+    "license": "See CelestiaContent README",
+    "bundled": false,
+    "bytes": 1440001,
+    "sha256": "3dccd0cc9909a03acc80efceb5bdc699d8aec9298a900920ae616fdcd29edc55"
+  },
+  "ganymede.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ganymede.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-3.0",
+    "bundled": true,
+    "bytes": 1460470,
+    "sha256": "0f2aee3be112d66d5d7d814b75e7ed3305db3c719aa427b5a112884a36a360cd"
+  },
+  "callisto.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/callisto.jpg",
+    "provider": "Celestia Project",
+    "license": "See CelestiaContent README",
+    "bundled": false,
+    "bytes": 1931997,
+    "sha256": "ab97bf4917448b1f1574580dc07c3526ca582d5f95d71217518d590951c1ee7a"
+  },
+  "titan-clouds.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan-clouds.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-4.0",
+    "bundled": true,
+    "bytes": 176108,
+    "sha256": "f10f9db6db73eabd7398ccba1bf835ab5010801cf2956d4d5ec557558e4a1a92"
+  },
+  "rhea.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/rhea.jpg",
+    "provider": "Celestia Project",
+    "license": "See CelestiaContent README",
+    "bundled": false,
+    "bytes": 2092203,
+    "sha256": "f75ebe525954d7682de41af2228f48a138b1dcbe034cb0fbe8ccc456eeea8fdd"
+  },
+  "enceladus.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/enceladus.jpg",
+    "provider": "Celestia Project",
+    "license": "See CelestiaContent README",
+    "bundled": false,
+    "bytes": 1891393,
+    "sha256": "25f002668e20860917b0bf594d7fc32b516bdde96dfeaf30513ecea69826f26e"
+  },
+  "titania.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/titania.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-SA-4.0",
+    "bundled": true,
+    "bytes": 144401,
+    "sha256": "55aea8ea3666fffb1cd39d89c7b453f300e04e6c00f5aab0f11476bc1ab14301"
+  },
+  "triton.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-3.0",
+    "bundled": true,
+    "bytes": 662510,
+    "sha256": "0b1a0fbbd14a0f06fb4593f73abff9f3516397aef95895211b1926090854e4d8"
+  },
+  "ariel.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ariel.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-SA-4.0",
+    "bundled": true,
+    "bytes": 427212,
+    "sha256": "17899b8198fb44907327c0f063cbabbd415a890914f1ff103bdffe8718cd7c9c"
+  },
+  "umbriel.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/umbriel.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-SA-4.0",
+    "bundled": true,
+    "bytes": 101804,
+    "sha256": "916e0a355b10d90b8e8b04b473f89a8558386d6a23beea429e9958e05221e739"
+  },
+  "oberon.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/oberon.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-SA-4.0",
+    "bundled": true,
+    "bytes": 97065,
+    "sha256": "7de46f0be23828a369cffaff32afc975eb0de3c35d5024252e735fe7e37db0c1"
+  },
+  "proteus.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/proteus.jpg",
+    "provider": "Celestia Project",
+    "license": "See CelestiaContent README",
+    "bundled": false,
+    "bytes": 47926,
+    "sha256": "e2b6f1ae61ec9f188636a40583e70c71f90f6f022bbea7843c25aff92a2f14bc"
+  },
+  "mercury-normal.png": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/mercury-normal.png",
+    "provider": "Celestia Project",
+    "license": "See CelestiaContent README",
+    "bundled": false,
+    "bytes": 7965030,
+    "sha256": "58cffd23ef4437838ad71d2c78110e686c7c7a39e743327825146f91346b08e7"
+  },
+  "mars-normal.png": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/mars-normal.png",
+    "provider": "Celestia Project",
+    "license": "See CelestiaContent README",
+    "bundled": false,
+    "bytes": 1567406,
+    "sha256": "8f2834a055a19a535848d429f9f9866e0a52bc8e84cabf70603fe90a5f4497f4"
+  },
+  "venus-clouds.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/venus-clouds.jpg",
+    "provider": "Celestia Project",
+    "license": "See CelestiaContent README",
+    "bundled": false,
+    "bytes": 113411,
+    "sha256": "33ebbd05bfcc64d43763748198b54f2d4d4f4d5d776df5b7ad41a4acb9c33bc9"
+  },
+  "jupiter.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/jupiter.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-3.0",
+    "bundled": true,
+    "bytes": 5152546,
+    "sha256": "82fcef5b104368879865601e446aecba81dfe13ad05d341f3c45e7beeed152d8"
+  },
+  "saturn.jpg": {
+    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/saturn.jpg",
+    "provider": "Celestia Project",
+    "license": "CC-BY-3.0",
+    "bundled": true,
+    "bytes": 687644,
+    "sha256": "09086aa5cb7ff38a41a31477ad967e4fb0e9703b2cb7a23f2c0c0a78381f27c4"
+  }
+}
